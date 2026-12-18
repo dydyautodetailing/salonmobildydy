@@ -874,26 +874,45 @@ const WA_NUMBER="6283894249432";
 const ORDER_STORAGE_KEY="dydy_last_order_v1";
 const USED_CODES_KEY="dydy_used_codes_v1";
 const CARS=[
-  ["Toyota Agya","Small"],["Toyota Ayla","Small"],["Toyota Yaris","Small"],["Toyota Raize","Small"],["Toyota Calya","Small"],["Toyota Avanza","Medium"],["Toyota Veloz","Medium"],["Toyota Rush","Medium"],["Toyota Corolla Cross","Medium"],["Toyota Innova","Large"],["Toyota Innova Zenix","Large"],["Toyota Fortuner","Large"],["Toyota Alphard","Large"],["Toyota Vellfire","Large"],["Toyota Camry","Large"],["Toyota Land Cruiser","Jumbo"],
-  ["Daihatsu Sigra","Small"],["Daihatsu Rocky","Small"],["Daihatsu Xenia","Medium"],["Daihatsu Terios","Medium"],
-  ["Honda Brio","Small"],["Honda Jazz","Small"],["Honda City","Small"],["Honda WR-V","Small"],["Honda HR-V","Medium"],["Honda BR-V","Medium"],["Honda Civic","Medium"],["Honda Accord","Large"],["Honda CR-V","Large"],
-  ["Suzuki Ignis","Small"],["Suzuki Baleno","Small"],["Suzuki S-Presso","Small"],["Suzuki Ertiga","Medium"],["Suzuki XL7","Medium"],["Suzuki Jimny","Small"],
-  ["Mitsubishi Mirage","Small"],["Mitsubishi Xpander","Medium"],["Mitsubishi Xpander Cross","Medium"],["Mitsubishi Outlander","Medium"],["Mitsubishi Pajero Sport","Large"],
+  ["Toyota Agya","Small"],["Toyota Ayla","Small"],["Toyota Yaris","Small"],["Toyota Raize","Small"],["Toyota Calya","Small"],["Toyota Avanza","Medium"],["Toyota Veloz","Medium"],["Toyota Rush","Medium"],["Toyota Corolla Cross","Medium"],["Toyota Yaris Cross","Medium"],["Toyota C-HR","Medium"],["Toyota Sienta","Medium"],["Toyota Kijang Innova","Large"],["Toyota Innova","Large"],["Toyota Innova Zenix","Large"],["Toyota Fortuner","Large"],["Toyota Alphard","Large"],["Toyota Vellfire","Large"],["Toyota Voxy","Large"],["Toyota Camry","Large"],["Toyota Corolla","Medium"],["Toyota Land Cruiser","Jumbo"],["Toyota Land Cruiser Prado","Large"],["Toyota HiAce","Jumbo"],["Toyota Hilux","Large"],
+  ["Daihatsu Sigra","Small"],["Daihatsu Ayla","Small"],["Daihatsu Rocky","Small"],["Daihatsu Xenia","Medium"],["Daihatsu Terios","Medium"],["Daihatsu Luxio","Medium"],["Daihatsu Gran Max","Large"],["Daihatsu Grand Max","Large"],
+  ["Honda Brio","Small"],["Honda Jazz","Small"],["Honda City","Small"],["Honda WR-V","Small"],["Honda HR-V","Medium"],["Honda BR-V","Medium"],["Honda Civic","Medium"],["Honda Accord","Large"],["Honda CR-V","Large"],["Honda City Hatchback","Small"],["Honda Step WGN","Large"],
+  ["Suzuki Ignis","Small"],["Suzuki Baleno","Small"],["Suzuki S-Presso","Small"],["Suzuki Ertiga","Medium"],["Suzuki XL7","Medium"],["Suzuki Jimny","Small"],["Suzuki APV","Medium"],["Suzuki Karimun Wagon R","Small"],["Suzuki Fronx","Small"],["Suzuki Grand Vitara","Medium"],
+  ["Mitsubishi Mirage","Small"],["Mitsubishi Xpander","Medium"],["Mitsubishi Xpander Cross","Medium"],["Mitsubishi Outlander","Medium"],["Mitsubishi Pajero Sport","Large"],["Mitsubishi Triton","Large"],["Mitsubishi Xforce","Medium"],["Mitsubishi Destinator","Medium"],
   ["Mazda 2","Small"],["Mazda 3","Medium"],["Mazda CX-3","Small"],["Mazda CX-30","Medium"],["Mazda CX-5","Medium"],["Mazda CX-60","Large"],["Mazda CX-8","Large"],["Mazda CX-9","Large"],
-  ["Nissan March","Small"],["Nissan Livina","Medium"],["Nissan Kicks","Small"],["Nissan Serena","Large"],["Nissan X-Trail","Large"],
-  ["Subaru XV","Medium"],["Subaru Forester","Medium"],["Subaru Outback","Large"],["Lexus UX","Medium"],["Lexus NX","Medium"],["Lexus RX","Large"],["Lexus LX","Jumbo"],
-  ["Hyundai i10","Small"],["Hyundai Creta","Medium"],["Hyundai Stargazer","Medium"],["Hyundai Tucson","Medium"],["Hyundai Kona Electric","Small"],["Hyundai Ioniq 5","Medium"],["Hyundai Ioniq 6","Medium"],["Hyundai Santa Fe","Large"],["Hyundai Palisade","Large"],["Hyundai Staria","Jumbo"],
+  ["Nissan March","Small"],["Nissan Livina","Medium"],["Nissan Kicks","Small"],["Nissan Serena","Large"],["Nissan X-Trail","Large"],["Nissan Terra","Large"],["Nissan Navara","Large"],["Nissan Elgrand","Large"],["Nissan Juke","Small"],["Nissan Leaf","Medium"],["Nissan Magnite","Small"],
+  ["Subaru XV","Medium"],["Subaru Forester","Medium"],["Subaru Outback","Large"],["Subaru Crosstrek","Medium"],["Subaru WRX","Medium"],
+  ["Lexus UX","Medium"],["Lexus NX","Medium"],["Lexus RX","Large"],["Lexus LX","Jumbo"],["Lexus LM","Jumbo"],["Lexus ES","Large"],
+  ["Hyundai i10","Small"],["Hyundai Creta","Medium"],["Hyundai Stargazer","Medium"],["Hyundai Tucson","Medium"],["Hyundai Kona Electric","Small"],["Hyundai Ioniq 5","Medium"],["Hyundai Ioniq 6","Medium"],["Hyundai Santa Fe","Large"],["Hyundai Palisade","Large"],["Hyundai Staria","Jumbo"],["Hyundai Stargazer X","Medium"],
   ["Kia Picanto","Small"],["Kia Sonet","Small"],["Kia Seltos","Medium"],["Kia Carens","Medium"],["Kia Niro EV","Medium"],["Kia EV6","Medium"],["Kia EV9","Large"],["Kia Carnival","Large"],["Kia Sorento","Large"],
   ["Genesis G70","Medium"],["Genesis G80","Large"],["Genesis GV70","Medium"],["Genesis GV80","Large"],
-  ["BYD Dolphin","Small"],["BYD Atto 3","Medium"],["BYD Seal","Medium"],["BYD M6","Large"],["BYD Sealion 7","Large"],["BYD Denza D9","Jumbo"],
-  ["Chery Tiggo 5X","Small"],["Chery Omoda 5","Medium"],["Chery Omoda E5","Medium"],["Chery Tiggo 7 Pro","Medium"],["Chery Tiggo 8 Pro","Large"],["Chery J6","Medium"],
-  ["Wuling Air EV","Small"],["Wuling Binguo EV","Small"],["Wuling Cloud EV","Medium"],["Wuling Alvez","Small"],["Wuling Almaz","Medium"],["Wuling Cortez","Large"],
-  ["MG 4 EV","Small"],["MG ZS EV","Medium"],["MG HS","Medium"],["MG Cyberster","Medium"],["Neta V","Small"],["Neta X","Medium"],["Aion Y Plus","Medium"],["Aion V","Medium"],["Aion Hyptec HT","Large"],["Geely Coolray","Small"],["Geely EX5","Medium"],["Jaecoo J7","Medium"],
+  ["BYD Dolphin","Small"],["BYD Atto 3","Medium"],["BYD Seal","Medium"],["BYD M6","Large"],["BYD Sealion 7","Large"],["BYD Denza D9","Jumbo"],["BYD Seagull","Small"],["BYD Atto 1","Small"],
+  ["Chery Tiggo 5X","Small"],["Chery Omoda 5","Medium"],["Chery Omoda E5","Medium"],["Chery Tiggo 7 Pro","Medium"],["Chery Tiggo 8 Pro","Large"],["Chery J6","Medium"],["Chery Tiggo 9","Large"],["Chery C5","Medium"],
+  ["Wuling Air EV","Small"],["Wuling Binguo EV","Small"],["Wuling Cloud EV","Medium"],["Wuling Alvez","Small"],["Wuling Almaz","Medium"],["Wuling Cortez","Large"],["Wuling Mitra EV","Medium"],["Wuling Darion","Large"],
+  ["MG 4 EV","Small"],["MG ZS EV","Medium"],["MG HS","Medium"],["MG Cyberster","Medium"],["MG ZS","Small"],["MG 5 GT","Medium"],
+  ["Neta V","Small"],["Neta X","Medium"],["Aion Y Plus","Medium"],["Aion V","Medium"],["Aion Hyptec HT","Large"],["Aion UT","Small"],
+  ["Geely Coolray","Small"],["Geely EX5","Medium"],["Geely Starray","Medium"],["Jaecoo J7","Medium"],["Jaecoo J8","Large"],["Jaecoo J5","Medium"],
   ["BMW Seri 1","Small"],["BMW Seri 2","Small"],["BMW Seri 3","Medium"],["BMW Seri 5","Large"],["BMW Seri 7","Jumbo"],["BMW X1","Small"],["BMW X3","Medium"],["BMW X5","Large"],["BMW X6","Large"],["BMW X7","Jumbo"],["BMW iX1","Small"],["BMW iX","Large"],
-  ["Mercedes-Benz A-Class","Small"],["Mercedes-Benz CLA","Small"],["Mercedes-Benz C-Class","Medium"],["Mercedes-Benz E-Class","Large"],["Mercedes-Benz S-Class","Jumbo"],["Mercedes-Benz GLA","Small"],["Mercedes-Benz GLB","Medium"],["Mercedes-Benz GLC","Medium"],["Mercedes-Benz GLE","Large"],["Mercedes-Benz GLS","Jumbo"],["Mercedes-Benz EQB","Medium"],["Mercedes-Benz EQE","Large"],
+  ["Mercedes-Benz A-Class","Small"],["Mercedes-Benz CLA","Small"],["Mercedes-Benz C-Class","Medium"],["Mercedes-Benz E-Class","Large"],["Mercedes-Benz S-Class","Jumbo"],["Mercedes-Benz GLA","Small"],["Mercedes-Benz GLB","Medium"],["Mercedes-Benz GLC","Medium"],["Mercedes-Benz GLE","Large"],["Mercedes-Benz GLS","Jumbo"],["Mercedes-Benz EQB","Medium"],["Mercedes-Benz EQE","Large"],["Mercedes-Benz G-Class","Jumbo"],["Mercedes-Benz V-Class","Jumbo"],["Mercedes-Benz Sprinter","Jumbo"],
   ["Audi A3","Small"],["Audi A4","Medium"],["Audi A6","Large"],["Audi Q2","Small"],["Audi Q3","Medium"],["Audi Q5","Medium"],["Audi Q7","Large"],["Audi Q8","Large"],
-  ["Volkswagen Polo","Small"],["Volkswagen Golf","Small"],["Volkswagen Tiguan","Medium"],["Volkswagen ID.4","Medium"],
-  ["Mini Cooper","Small"],["Mini Countryman","Medium"],["Volvo XC40","Medium"],["Volvo XC60","Medium"],["Volvo XC90","Large"],["Porsche Macan","Medium"],["Porsche Cayenne","Large"],["Porsche 911","Medium"],["Peugeot 2008","Small"],["Peugeot 3008","Medium"],["Peugeot 5008","Large"]
+  ["Volkswagen Polo","Small"],["Volkswagen Golf","Small"],["Volkswagen Tiguan","Medium"],["Volkswagen ID.4","Medium"],["Volkswagen ID. Buzz","Large"],
+  ["Mini Cooper","Small"],["Mini Countryman","Medium"],["Volvo XC40","Medium"],["Volvo XC60","Medium"],["Volvo XC90","Large"],["Volvo EX30","Small"],
+  ["Porsche Macan","Medium"],["Porsche Cayenne","Large"],["Porsche 911","Medium"],["Porsche Panamera","Large"],["Porsche Taycan","Large"],
+  ["Peugeot 2008","Small"],["Peugeot 3008","Medium"],["Peugeot 5008","Large"],
+  ["Tesla Model 3","Medium"],["Tesla Model Y","Medium"],["Tesla Model S","Large"],["Tesla Model X","Large"],
+  ["Ford Fiesta","Small"],["Ford Focus","Small"],["Ford Everest","Large"],["Ford Ranger","Large"],["Ford Mustang","Medium"],["Ford Explorer","Large"],
+  ["Chevrolet Spark","Small"],["Chevrolet Trax","Small"],["Chevrolet Trailblazer","Medium"],["Chevrolet Captiva","Medium"],
+  ["Land Rover Defender","Large"],["Land Rover Discovery","Large"],["Land Rover Discovery Sport","Medium"],["Range Rover Evoque","Medium"],["Range Rover Velar","Large"],["Range Rover","Jumbo"],
+  ["Jeep Wrangler","Large"],["Jeep Compass","Medium"],["Jeep Cherokee","Medium"],["Jeep Renegade","Small"],
+  ["Isuzu MU-X","Large"],["Isuzu D-Max","Large"],["Isuzu Panther","Large"],["Isuzu Traga","Large"],
+  ["Datsun Go","Small"],["Datsun Cross","Small"],["DFSK Glory 560","Medium"],["DFSK Glory i-Auto","Medium"],["DFSK Gelora","Medium"],
+  ["Changan Lumin","Small"],["Changan CS75","Medium"],["Jetour Dashing","Medium"],["Jetour X70","Medium"],["Jetour T2","Large"],
+  ["VinFast VF 3","Small"],["VinFast VF 5","Small"],["VinFast VF 6","Medium"],["VinFast VF e34","Medium"],
+  ["Zeekr X","Medium"],["Zeekr 009","Jumbo"],["Xpeng G6","Medium"],["Leapmotor C10","Medium"],["Leapmotor T03","Small"],["Lynk & Co 06","Medium"],["Polestar 2","Medium"],["Polestar 4","Medium"],
+  ["Renault Kwid","Small"],["Renault Triber","Small"],["Renault Duster","Medium"],["Renault Koleos","Medium"],
+  ["Citroen C3","Small"],["Citroen C3 Aircross","Small"],["Citroen E-C3","Small"],
+  ["Jaguar E-Pace","Medium"],["Jaguar F-Pace","Large"],["Jaguar I-Pace","Medium"],
+  ["Ferrari 488","Medium"],["Lamborghini Huracan","Medium"],["Bentley Bentayga","Large"],["Rolls-Royce Cullinan","Jumbo"],["Maserati Grecale","Medium"],["McLaren 720S","Medium"]
 ];
 
 const SERVICES=[
@@ -1061,10 +1080,11 @@ function getCarSize(name){
   if(exact) return exact[1];
   const partial=CARS.find(c=>clean.includes(c[0].toLowerCase())||c[0].toLowerCase().includes(clean));
   if(partial) return partial[1];
-  if(/land cruiser|lx|gls|x7|series 7|seri 7|denza|staria|sprinter|v-class|escalade/.test(clean)) return "Jumbo";
-  if(/innova|fortuner|pajero|alphard|vellfire|palisade|santa fe|ev9|carnival|x5|x6|gle|q7|q8|xc90|cayenne|tiggo 8|cortez|hyptec|sealion/.test(clean)) return "Large";
-  if(/avanza|veloz|xpander|hr-v|cr-v|civic|creta|stargazer|ioniq|tucson|cx-5|atto 3|seal|omoda|alvez|almaz|aion|x3|glc|q5|xc60|macan/.test(clean)) return "Medium";
-  return "Small";
+  if(/land cruiser|lx|gls|x7|series 7|seri 7|denza|staria|sprinter|v-class|hiace|hi-ace|grand max|gran max|alphard|vellfire|lm |escalade|cullinan|photon|traviz/.test(clean)) return "Jumbo";
+  if(/innova|fortuner|pajero|alphard|vellfire|palisade|santa fe|ev9|carnival|x5|x6|gle|q7|q8|xc90|cayenne|tiggo 8|tiggo 9|cortez|hyptec|sealion|voxy|serena|elgrand|stargazer|everest|ranger|triton|navara|mu-x|d-max|hilux|defender|wrangler|model x|model s|g-class|g class|sprinter|v class|t2|t-2|j8/.test(clean)) return "Large";
+  if(/avanza|veloz|xpander|hr-v|cr-v|civic|creta|ioniq|tucson|cx-5|atto 3|seal|omoda|alvez|almaz|aion|x3|glc|q5|xc60|macan|sienta|yaris cross|chr|c-hr|apv|luxio|karimun|fronx|vitara|xforce|destinator|carens|seltos|sonet|model 3|model y|mustang|dashing|duster|koleos|t03|c10|g6|zeekr|vf|vinfast|glory|cs75/.test(clean)) return "Medium";
+  if(/pickup|pick up|double cabin|double cab|single cabin|van|box|blind van|engkel|truk|truck|bus|elf|canter|colt|traga|l300/.test(clean)) return "Large";
+  return "Medium";
 }
 function initCars(){const dl=document.getElementById("carList");if(dl) dl.innerHTML=CARS.map(c=>`<option value="${c[0]}">`).join("")}
 function showLoader(text){if(window.innerWidth<=768) return;const l=document.getElementById("loader");if(text) document.getElementById("loaderText").textContent=text;l.classList.add("show")}
