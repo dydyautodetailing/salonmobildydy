@@ -410,49 +410,67 @@ footer .btn{color:#FFD700 !important;text-decoration-color:#FFD700}footer .btn-w
 </table></div>
 </div></section>
 
-<section class="page" id="page-tentang" style="background:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url('foto-detailer.jpeg') !important;background-size:cover !important;background-position:center !important;"> 
-  <div class="tentang-bg" style="background:transparent !important;"> 
-    <h2 style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Tentang Kami</h2> 
-    <p class="sub" style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Informasi profil, standar operasional, dan jaminan kualitas layanan kami.</p> 
-    <h3 style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Salon Mobil Panggilan - Home Service untuk Jakarta, Bekasi &amp; sekitarnya dengan lebih dari 500+ kendaraan</h3> 
-    <p style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Sejak 2021 kami home service untuk semua jenis mobil dan jaminan kualitas bersama pemilik kendaraan sebelum serah terima unit.<br>IG: <b>@dydyautodetailing</b> • TikTok: <b>@dydyautodetailing</b></p> 
-    <h3 style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;margin-top:14px;">Keunggulan &amp; Standar Layanan Kami</h3> 
-    <ul class="keunggulan-list" style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;"> 
-      <li><b>Produk Premium &amp; Aman:</b> Menggunakan chemical, compound, dan coating berstandar detailing dengan pH seimbang yang aman untuk pernis cat, karet, serta material interior.</li> 
-      <li><b>SOP Pengerjaan Teliti:</b> Proses bertahap mulai dari pencucian aman anti-baret, dekontaminasi jamur/aspal, koreksi cat (paint correction), hingga proteksi akhir tanpa ada tahapan yang dipotong.</li> 
-      <li><b>Peralatan Mandiri Lengkap:</b> Tim kami membawa perlengkapan sendiri (mesin poles, vacuum, steamer, kabel rol); Anda cukup menyediakan akses air dan listrik standar rumah.</li> 
-      <li><b>Harga Transparan:</b> Inspeksi kondisi mobil dilakukan di awal sebelum pengerjaan dengan estimasi harga jelas sesuai ukuran kendaraan tanpa biaya tersembunyi.</li> 
-      <li><b>Quality Control &amp; Garansi:</b> Pengecekan hasil akhir dilakukan langsung bersama pemilik kendaraan, dilengkapi panduan perawatan pasca-coating untuk hasil kilap maksimal dan tahan lama.</li> 
-    </ul> 
-    <div class="card" style="margin-top:14px;background:transparent !important;border:none !important;box-shadow:none !important;color:#FFFFFF !important;"> 
-      <h3 style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Apa yang Kami Bawa ke Lokasi Anda?</h3> 
-      <p style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Kami bawa semua peralatan sendiri, Anda tidak perlu siapkan alat apa-apa:</p> 
-      <ul style="font-size:13px;margin:8px 0 12px 18px;color:#FFFFFF !important;text-shadow:0 2px 10px #000;"> 
-        <li>Mesin poles + pad poles</li> 
-        <li>Vacuum + extractor interior</li> 
-        <li>Selang + semprotan</li> 
-        <li>Cairan detailing premium</li> 
-        <li>Kain microfiber bersih, sikat detail, kuas</li> 
-      </ul> 
-      <h3 style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Yang perlu Anda siapkan:</h3> 
-      <ul style="font-size:13px;margin:8px 0 0 18px;color:#FFFFFF !important;text-shadow:0 2px 10px #000;"> 
-        <li>Air (keran / selang)</li> 
-        <li>Listrik (colokan biasa)</li> 
-        <li>Tempat parkir yang cukup</li> 
-        <li>Kalau bisa ada kanopi / garasi</li> 
-      </ul> 
-    </div> 
-    <div class="garansi-box" style="background:transparent !important;border:none !important;box-shadow:none !important;color:#FFFFFF !important;"> 
-      <h3 style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Garansi Pengerjaan Kami</h3> 
-      <p style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;"> 
-        <b>1. Garansi Cek Bareng</b> — dirapikan di tempat jika ada yang kurang.<br> 
-        <b>2. Garansi Foto Sebelum &amp; Sesudah</b> — dokumentasi objektif.<br> 
-        <b>3. Garansi Reschedule Hujan</b> — tanpa biaya.<br> 
-        <b>4. Garansi Nano Ceramic 1 Tahun</b> — sesuai syarat perawatan berkala &amp; cek 6 bulan. 
-      </p> 
-    </div> 
-    <div class="card" style="margin-top:14px;background:transparent !important;border:none !important;box-shadow:none !important;color:#FFFFFF !important;"><h3 style="color:#FFFFFF !important;text-shadow:0 2px 10px #000;">Video Kami Bekerja</h3><div class="video-box" style="margin-top:10px"><video controls playsinline preload="metadata" onerror="handleVideoError(this)"><source src="video-teknisi.mp4" type="video/mp4"></video></div></div> 
-  </div> 
+<style>
+/* TENTANG KAMI - foto detailer jadi background transparan, tulisan putih terang */
+#page-tentang{position:relative;isolation:isolate;background:#111 !important;overflow:hidden}
+#page-tentang::before{content:"";position:absolute;inset:0;background-image:url('foto-detailer.jpeg');background-size:cover;background-position:center;opacity:.42;z-index:-1}
+#page-tentang::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.58));z-index:-1}
+#page-tentang .wrap{position:relative;z-index:1}
+#page-tentang h2,#page-tentang h3,#page-tentang p,#page-tentang li,#page-tentang b,#page-tentang .sub{color:#FFFFFF !important;text-shadow:0 1px 0 #000,0 2px 8px rgba(0,0,0,.95),0 0 22px rgba(0,0,0,.9) !important}
+#page-tentang .card,#page-tentang .garansi-box{background:rgba(0,0,0,.55) !important;border:1px solid rgba(255,255,255,.35) !important;box-shadow:none !important}
+#page-tentang .video-box{border:1px solid rgba(255,255,255,.35) !important}
+</style>
+
+<section class="page" id="page-tentang">
+<div class="tentang-bg"><div class="wrap sec">
+<h2>Tentang Kami</h2><p class="sub">Informasi profil, standar operasional, dan jaminan kualitas layanan kami.</p>
+<div class="grid2" style="margin-top:16px">
+<div>
+<div class="card" style="border:2px solid var(--gold)"><h3>Salon Mobil Panggilan — Sejak 2021</h3><p>Layanan 100% home service untuk Jakarta, Bekasi &amp; sekitarnya dengan lebih dari <b>500+ kendaraan</b> ditangani. Standar layanan kami: inspeksi kualitas bersama pemilik kendaraan sebelum serah terima unit.<br><br>IG: <b>@dydyautodetailing</b> • TikTok: <b>@dydyautodetailing0</b></p>
+</div>
+<div class="card" style="margin-top:14px">
+  <h3>Keunggulan &amp; Standar Layanan Kami</h3>
+  <ul class="keunggulan-list">
+    <li><b>Produk Premium &amp; Aman:</b> Menggunakan chemical, compound, dan coating berstandar detailing dengan pH seimbang yang aman untuk pernis cat, karet, serta material interior.</li>
+    <li><b>SOP Pengerjaan Teliti:</b> Proses bertahap mulai dari pencucian aman anti-baret, dekontaminasi jamur/aspal, koreksi cat (paint correction), hingga proteksi akhir tanpa ada tahapan yang dipotong.</li>
+    <li><b>Peralatan Mandiri Lengkap:</b> Tim kami membawa perlengkapan sendiri (mesin poles, vacuum, steamer, kabel rol); Anda cukup menyediakan akses air dan listrik standar rumah.</li>
+    <li><b>Harga Transparan:</b> Inspeksi kondisi mobil dilakukan di awal sebelum pengerjaan dengan estimasi harga jelas sesuai ukuran kendaraan tanpa biaya tersembunyi.</li>
+    <li><b>Quality Control &amp; Garansi:</b> Pengecekan hasil akhir dilakukan langsung bersama pemilik kendaraan, dilengkapi panduan perawatan pasca-coating untuk hasil kilap maksimal dan tahan lama.</li>
+  </ul>
+</div>
+<div class="card" style="margin-top:14px">
+  <h3>Apa yang Kami Bawa ke Lokasi Anda?</h3>
+  <p>Kami bawa semua peralatan sendiri, Anda tidak perlu siapkan alat apa-apa:</p>
+  <ul style="font-size:13px;margin:8px 0 12px 18px">
+    <li>Mesin poles + pad poles</li>
+    <li>Vacuum + extractor interior</li>
+    <li>Selang + semprotan</li>
+    <li>Cairan detailing premium</li>
+    <li>Kain microfiber bersih, sikat detail, kuas</li>
+  </ul>
+  <h3>Yang perlu Anda siapkan:</h3>
+  <ul style="font-size:13px;margin:8px 0 0 18px">
+    <li>Air (keran / selang)</li>
+    <li>Listrik (colokan biasa)</li>
+    <li>Tempat parkir yang cukup</li>
+    <li>Kalau bisa ada kanopi / garasi</li>
+  </ul>
+</div>
+</div>
+<div>
+<div class="garansi-box">
+  <h3>Garansi Pengerjaan Kami</h3>
+  <p>
+    <b>1. Garansi Cek Bareng</b> — dirapikan di tempat jika ada yang kurang.<br>
+    <b>2. Garansi Foto Sebelum &amp; Sesudah</b> — dokumentasi objektif.<br>
+    <b>3. Garansi Reschedule Hujan</b> — tanpa biaya.<br>
+    <b>4. Garansi Nano Ceramic 1 Tahun</b> — sesuai syarat perawatan berkala &amp; cek 6 bulan.
+  </p>
+</div>
+<div class="card" style="margin-top:14px"><h3>Video Kami Bekerja</h3><div class="video-box" style="margin-top:10px"><video controls playsinline preload="metadata" onerror="handleVideoError(this)"><source src="video-teknisi.mp4" type="video/mp4"></video></div></div>
+</div>
+</div>
+</div></div>
 </section>
 
 <section class="page" id="page-layanan"><div class="wrap sec">
