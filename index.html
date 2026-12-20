@@ -738,7 +738,7 @@ footer .btn{color:#FFD700 !important;text-decoration-color:#FFD700}footer .btn-w
 
 <div class="wa-wrap">
   <div class="wa-tooltip" role="tooltip"><b><span class="wa-dot"></span>ADMIN DYDY</b>Online — Mau booking / tanya jadwal hari ini</div>
-  <a class="float-wa" href="https://wa.me/6283894249432" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"></a>
+  <a class="float-wa" href="https://wa.me/6283894249432?text=Halo%20kak%20Dydy%2C%20saya%20mau%20tanya%20detailing%20%2F%20salon%20mobil%20panggilan%0A%0ANama%20%3A%20%0AMobil%20%3A%20%0ALokasi%20%3A%20%0ALayanan%20%3A%20%0AJadwal%20%3A%20" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"></a>
 </div>
 
 <!-- === MODAL ADMIN INVOICE === -->
@@ -770,8 +770,8 @@ footer .btn{color:#FFD700 !important;text-decoration-color:#FFD700}footer .btn-w
         <div><label>Tanggal Pengerjaan</label><input type="date" id="dinvDate" /></div>
         <div><label>Nama Pelanggan</label><input type="text" id="dinvCust" placeholder="Contoh: Budi Santoso" /></div>
       </div>
-      <div><label>No. WA / Alamat</label><input type="text" id="dinvAddr" placeholder="Contoh: 0812-xxxx / Kemayoran" /></div>
-
+      <div><label>No. WA</label><input type="text" id="dinvWa" placeholder="Contoh: 0812-xxxx" /></div>
+<div><label>Alamat</label><input type="text" id="dinvAddr" placeholder="Contoh: Kemayoran" /></div>
       <div class="dydy-grid-2">
         <div>
           <label>Merk &amp; Tipe Mobil (Kalkulator Otomatis)</label>
@@ -841,7 +841,7 @@ footer .btn{color:#FFD700 !important;text-decoration-color:#FFD700}footer .btn-w
         <div class="dinv-badge"><div class="title">INVOICE</div><div class="meta">No: <span id="dpNo"></span><br>Kode Pesanan: <strong id="dpOrderCode">-</strong><br>Tgl: <span id="dpDate"></span><br><span class="dinv-status-pill" id="dpStatus"></span></div></div>
       </div>
       <div class="dinv-body">
-        <div class="dinv-info-box"><div><strong>Ditagihkan kepada:</strong><br><span id="dpCust"></span><br><span id="dpAddr"></span></div><div style="text-align:right;"><strong>Kendaraan:</strong><br><span id="dpCar"></span></div></div>
+        <div class="dinv-info-box"><div><strong>Ditagihkan kepada:</strong><br><span id="dpCust"></span><br><span id="dpWa"></span><br><span id="dpAddr"></span><div style="text-align:right;"><strong>Kendaraan:</strong><br><span id="dpCar"></span></div></div>
         <table class="dinv-table"><thead><tr><th>Deskripsi Layanan</th><th class="dinv-right">Harga</th></tr></thead><tbody><tr><td id="dpSvc"></td><td class="dinv-right" id="dpPrice"></td></tr><tr id="dpExtraRow"><td>Biaya Tambahan / Transport</td><td class="dinv-right" id="dpExtra"></td></tr><tr class="dinv-total"><td>TOTAL TAGIHAN</td><td class="dinv-right" id="dpTotal"></td></tr></tbody></table>
         <div class="dinv-pay"><strong>Pembayaran Transfer:</strong><br>BCA <strong>5211 7397 12</strong> a.n. <strong>Maulana Agung Prasetyo</strong></div>
         <div id="dpNoteBox" style="margin-top:12px;font-size:12px;color:#444;"><strong>Catatan:</strong> <span id="dpNote"></span></div>
@@ -1325,12 +1325,10 @@ function syncOrderFromBooking(force){
   if(orderEl && (force || !orderEl.value.trim()) && draft.orderCode) orderEl.value=draft.orderCode;
   const custEl=document.getElementById("dinvCust");
   if(custEl && (force || !custEl.value.trim()) && draft.nama && draft.nama!=="-") custEl.value=draft.nama;
-  const addrEl=document.getElementById("dinvAddr");
-  if(addrEl && (force || !addrEl.value.trim())){
-    const parts=[draft.wa,draft.lokasi&&draft.lokasi!=="-"?draft.lokasi:""].filter(Boolean);
-    if(parts.length) addrEl.value=parts.join(" / ");
-  }
-  const carEl=document.getElementById("dinvCarInput");
+  const waEl=document.getElementById("dinvWa");
+if(waEl && (force || !waEl.value.trim()) && draft.wa) waEl.value=draft.wa;
+const addrEl=document.getElementById("dinvAddr");
+if(addrEl && (force || !addrEl.value.trim()) && draft.lokasi && draft.lokasi!="-") addrEl.value=draft.lokasi;  const carEl=document.getElementById("dinvCarInput");
   if(carEl && (force || !carEl.value.trim()) && draft.mobil && draft.mobil!=="-") carEl.value=draft.mobil;
   const svcEl=document.getElementById("dinvSvcKey");
   if(svcEl && draft.svcId && SVC_MAP[draft.svcId]) svcEl.value=draft.svcId;
@@ -1444,6 +1442,7 @@ function applyInvoiceToPreview(inv){
   document.getElementById("dpStatus").innerText=inv.status;
   document.getElementById("dpCust").innerText=inv.cust;
   document.getElementById("dpSigCust").innerText=inv.cust!=="-"?inv.cust:"( ______________________ )";
+  document.getElementById("dpWa").innerText=inv.wa||"-";
   document.getElementById("dpAddr").innerText=inv.addr;
   document.getElementById("dpCar").innerText=inv.car;
   document.getElementById("dpSvc").innerText=inv.svc;
@@ -1487,8 +1486,9 @@ function dydyGenInv(shouldSave){
     orderCode,
     date:document.getElementById("dinvDate").value||_t.toISOString().split("T")[0],
     status:document.getElementById("dinvStatus").value,
-    cust:document.getElementById("dinvCust").value.trim()||"-",
-    addr:document.getElementById("dinvAddr").value.trim()||"-",
+  cust:document.getElementById("dinvCust").value.trim()||"-",
+  addr:document.getElementById("dinvAddr").value.trim()||"-",
+  wa:document.getElementById("dinvWa").value.trim()||"-",
     car:carFull,
     svc:svcLabel,
     addons,
@@ -1516,6 +1516,7 @@ function dydyBuildInvoiceWaText(){
   const date=document.getElementById("dpDate").innerText.trim();
   const status=document.getElementById("dpStatus").innerText.trim();
   const cust=document.getElementById("dpCust").innerText.trim();
+  const wa=document.getElementById("dpWa").innerText.trim();
   const addr=document.getElementById("dpAddr").innerText.trim();
   const car=document.getElementById("dpCar").innerText.trim();
   const svc=document.getElementById("dpSvc").innerText.trim();
@@ -1536,7 +1537,8 @@ function dydyBuildInvoiceWaText(){
     "Status: *"+status+"*",
     "",
     "Pelanggan: "+cust,
-    "Kontak/Alamat: "+addr,
+    "No. WA: "+wa,
+    "Alamat: "+addr,
     "Kendaraan: "+car,
     "Layanan: "+svc+" ("+price+")"
   ];
