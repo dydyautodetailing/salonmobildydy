@@ -8,7 +8,7 @@
           "value": "salonmobildydy.vercel.app"
         }
       ],
-      "destination": "https://salonmobildydy.com/:path*",
+      "destination": "https://www.salonmobildydy.com/:path*",
       "permanent": true
     }
   ]
