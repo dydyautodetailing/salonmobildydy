@@ -9,7 +9,7 @@
         }
       ],
       "destination": "https://salonmobildydy.com/:path*",
-      "permanent": false
+      "permanent": true
     }
   ]
 }
