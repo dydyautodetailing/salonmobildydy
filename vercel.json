@@ -8,19 +8,8 @@
           "value": "salonmobildydy.vercel.app"
         }
       ],
-      "destination": "https://www.salonmobildydy.com/:path*",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "salonmobildydy-vmgw.vercel.app"
-        }
-      ],
-      "destination": "https://www.salonmobildydy.com/:path*",
-      "permanent": true
+      "destination": "https://salonmobildydy.com/:path*",
+      "permanent": false
     }
   ]
 }
